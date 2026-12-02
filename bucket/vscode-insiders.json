@@ -1,5 +1,5 @@
 {
-    "version": "1.149.0-d7885d3",
+    "version": "1.150.0-aaed1d5",
     "description": "Visual Studio Code is a lightweight but powerful source code editor (Insiders, Portable Edition).",
     "homepage": "https://code.visualstudio.com/",
     "license": {
@@ -17,22 +17,22 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://vscode.download.prss.microsoft.com/dbazure/download/insider/d7885d3da4a36d9ce6e51a1ee2d4710883450396/VSCode-win32-x64-1.149.0-insider.zip",
-                "https://vscode.download.prss.microsoft.com/dbazure/download/insider/d7885d3da4a36d9ce6e51a1ee2d4710883450396/vscode_cli_win32_x64_cli.zip"
+                "https://vscode.download.prss.microsoft.com/dbazure/download/insider/aaed1d59c26b612ed7495a34b0e154da910b0bcc/VSCode-win32-x64-1.150.0-insider.zip",
+                "https://vscode.download.prss.microsoft.com/dbazure/download/insider/aaed1d59c26b612ed7495a34b0e154da910b0bcc/vscode_cli_win32_x64_cli.zip"
             ],
             "hash": [
-                "62677f673793e6667763675f95b7ed356c82d7d9748186e9d1eb61ca25045612",
-                "50a173f112d33e0978411ba9b958fcba67f85bb07a797309cd10a55dd98bda12"
+                "1d18aab6158f6f13a2e6055b367f9eae2e790217d443ceb7e39abdb49cc39649",
+                "d406d1680af6369effdaa5c96b14ce1c75ace77b6131eecf61dd3dbdffcd443e"
             ]
         },
         "arm64": {
             "url": [
-                "https://vscode.download.prss.microsoft.com/dbazure/download/insider/d7885d3da4a36d9ce6e51a1ee2d4710883450396/VSCode-win32-arm64-1.149.0-insider.zip",
-                "https://vscode.download.prss.microsoft.com/dbazure/download/insider/d7885d3da4a36d9ce6e51a1ee2d4710883450396/vscode_cli_win32_arm64_cli.zip"
+                "https://vscode.download.prss.microsoft.com/dbazure/download/insider/aaed1d59c26b612ed7495a34b0e154da910b0bcc/VSCode-win32-arm64-1.150.0-insider.zip",
+                "https://vscode.download.prss.microsoft.com/dbazure/download/insider/aaed1d59c26b612ed7495a34b0e154da910b0bcc/vscode_cli_win32_arm64_cli.zip"
             ],
             "hash": [
-                "1d2b4c32932cf201ae3ad874cd429ec743d6cf607fad9178ac592a38996e134b",
-                "34eb5e80df7af365bf1b730ff7ef0dc3edbeaf4e714080792de700c4a648dbe4"
+                "2292376864e44a035c6ca02dcba6eb141fd4cef5c25cb07406c1b14eb4ae0642",
+                "abe0e5b4365b2f811278f08ff5864a365ada3f339049c7d0c9dad204aab2a945"
             ]
         }
     },
