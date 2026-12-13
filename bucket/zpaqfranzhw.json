@@ -1,12 +1,12 @@
 {
-    "version": "66.3",
+    "version": "66.4",
     "description": "Advanced and compatible fork of ZPAQ 7.15 with support for HW accelerated SHA1 instructions (Windows 64 only)",
     "homepage": "https://github.com/fcorbelli/zpaqfranz",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/fcorbelli/zpaqfranz/releases/download/66.3/zpaqfranzhw.exe",
-            "hash": "7c844511a08890ffa68e6ffcafcb5b99a40f220740902ae69150b1b3d140fbab",
+            "url": "https://github.com/fcorbelli/zpaqfranz/releases/download/66.4/zpaqfranzhw.exe",
+            "hash": "7dd043959d6826d2d3f8af6471d819ef9d9c521dca946a5f40121cd709522437",
             "bin": [
                 [
                     "zpaqfranzhw.exe",
