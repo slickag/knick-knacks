@@ -1,5 +1,5 @@
 {
-    "version": "2026.12.27.011052",
+    "version": "2026.12.29.012406",
     "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
     "homepage": "https://github.com/rustdesk/rustdesk",
     "license": "AGPL-3.0-only",
@@ -10,12 +10,12 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/rustdesk/rustdesk/releases/download/nightly/rustdesk-1.5.5-x86_64.msi",
-            "hash": "94821e066123e315e680b97d9604525cd890cc55fec1cbd452da286ec59463a3",
+            "hash": "84ad8087c6c89016f8f65f5863487f15dbd9c022bb4c0aef20f61c34ae6188a9",
             "extract_dir": "PFiles64\\RustDesk"
         },
         "32bit": {
             "url": "https://github.com/rustdesk/rustdesk/releases/download/nightly/rustdesk-1.5.5-x86-sciter.exe#/RustDesk.exe",
-            "hash": "908cb0664d0d544dc7e7be24ee2c167c7c6261403dbedfff80be34f108a3e267",
+            "hash": "5988102893bfe80c4f63358b11d376265e3e8cdb48360129f9b26dd9610b9c1f",
             "pre_install": "Get-ChildItem \"$dir\" 'rustdesk-*.exe' | Select-Object -First 1 | Rename-Item -NewName 'RustDesk.exe'"
         }
     },
